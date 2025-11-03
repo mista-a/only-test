@@ -1,0 +1,55 @@
+@use "../../../styles/variables"
+
+.circle
+  border: 1px solid variables.color('black_blue', 0.2)
+  border-radius: 50%
+  transition: transform 0.5s ease
+
+.point
+  position: absolute
+  z-index: 1
+  border-radius: 50%
+  cursor: pointer
+  display: flex
+  align-items: center
+  justify-content: center
+  transition: all 0.3s ease
+
+  transform: scale(var(--visual-scale))
+  transform-origin: center
+  border: 1px solid variables.color('black_blue', 0.3)
+  background: variables.color('black_blue')
+
+  -webkit-font-smoothing: antialiased
+  -moz-osx-font-smoothing: grayscale
+  font-smoothing: antialiased
+
+.point
+  &:hover, &Active
+    background: #f4f5f9
+    transform: scale(1)
+
+.pointContent
+  position: relative
+  transition: transform 0.5s
+
+.pointNumber
+  font-weight: bold
+  color: black
+  font-size: 20px
+
+.point
+  &Active
+    .pointLabel
+      opacity: 1
+      visibility: visible
+
+.pointLabel
+  position: absolute
+  left: 50px
+  font-weight: bold
+  font-size: 20px
+  line-height: 30px
+  opacity: 0
+  visibility: hidden
+  transition: opacity 1.5s

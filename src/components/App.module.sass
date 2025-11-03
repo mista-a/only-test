@@ -1,0 +1,73 @@
+@use "../styles/variables"
+@use "../styles/breakpoints"
+
+.wrapper
+  display: flex
+  flex-direction: column
+  gap: 56px
+
+  position: relative
+  height: 100vh
+  padding-top: 170px
+  margin-left: 320px
+  margin-right: 160px
+
+  background: (
+    linear-gradient(to right, variables.color('border') 1px, transparent 1px) center
+  )
+  background-size: 1px 100%, 100% 1px
+  background-repeat: no-repeat
+
+  border-left: 1px solid variables.color('border')
+  border-right: 1px solid variables.color('border')
+  +breakpoints.mobile
+    width: 100vw
+    padding-top: 60px
+    margin-left: 20px
+    border: none
+    background: none
+
+.headerLine
+  height: 120px
+  width: 5px
+  background: linear-gradient(variables.color('blue'), variables.color('fuschina')),
+  +breakpoints.mobile
+    display: none
+
+.header
+  display: flex
+  gap: 74px
+  align-items: center
+
+.headerText
+  max-width: 353px
+
+  font-size: 56px
+  line-height: 120%
+  font-weight: bold
+
+  color: #42567A
+  +breakpoints.mobile
+    max-width: 123px
+    font-size: 20px
+
+.container
+  display: flex
+  flex-direction: column
+  gap: 56px
+  padding-left: 80px
+  +breakpoints.mobile
+    padding-left: 0
+    gap: 20px
+
+.timePeriodController
+  display: none
+  +breakpoints.mobile
+    display: flex
+    align-items: center
+    gap: 40px
+
+.pagination
+  display: none
+  +breakpoints.mobile
+  display: block

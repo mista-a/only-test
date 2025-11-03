@@ -1,0 +1,57 @@
+@use "../../styles/variables"
+@use "../../styles/breakpoints"
+
+.historicalDates
+  +breakpoints.mobile
+    display: flex
+    flex-direction: column
+    gap: 56px
+    min-height: fit-content
+    max-width: 280px
+
+.timePeriodWrapper
+  display: flex
+  justify-content: center
+
+.centeredLine
+  height: 1px
+  width: 100%
+  position: absolute
+  top: 50%
+  background: variables.color('border')
+  +breakpoints.mobile
+    display: none
+
+.timePeriodDisplayWrapper
+  height: 335px
+  +breakpoints.mobile
+    height: auto
+
+.timePeriodDisplay
+  position: absolute
+  left: 50%
+  top: 50%
+  transform: translateX(-50%) translateY(-50%)
+  width: 100%
+  +breakpoints.mobile
+    position: relative
+
+.timePeriodRadio
+  position: absolute
+  left: 50%
+  top: 50%
+  transform: translateX(-50%) translateY(-50%)
+  +breakpoints.mobile
+    display: none
+
+.timePeriodController
+  +breakpoints.mobile
+    display: none
+
+.mobileSeparatore
+  display: none
+  +breakpoints.mobile
+    display: block
+    width: 100%
+    height: 1px
+    background: variables.color('black_blue', 0.2)
